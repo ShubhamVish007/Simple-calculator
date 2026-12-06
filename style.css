@@ -3,21 +3,26 @@ body {
   margin-top: 100px;
   padding: 10px;
   background-color: aqua;
+  display: flex;
+  justify-content: center;
 }
 .header {
   background-color: #f2f2f2;
-  padding: 20px;
+  padding: 50px;
+  width: 350px;
   margin-bottom: 20px;
   font-size: 24px;
   font-weight: bold;
   text-align: center;
+  border-radius: 8px;
 }
 #display {
   height: 100px;
   width: 350px;
   margin-bottom: 50px;
+  border-radius: 8px;
   text-align: right;
-  font-weight: 700;
+  font-weight: bolder;
   font-size: larger;
 }
 .button {
@@ -30,9 +35,13 @@ body {
 .buttons {
   padding: 15px;
   font-size: 20px;
+  font-weight: bolder;
   border-radius: 8px;
   cursor: pointer;
 }
 .buttons:hover {
   background-color: #bf03f8;
+}
+.backspace {
+  grid-column: span 4;
 }

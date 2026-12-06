@@ -5,6 +5,8 @@ buttons.forEach(function (button) {
   button.addEventListener("click", function () {
     if (button.textContent === "C") {
       display.value = "";
+    } else if (button.textContent === "⌫") {
+      display.value = display.value.slice(0, -1);
     } else if (button.textContent === "=") {
       if (display.value.includes("+")) {
         let numbers = display.value.split("+");
